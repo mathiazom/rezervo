@@ -1563,14 +1563,14 @@ wheels = [
 
 [[package]]
 name = "types-python-crontab"
-version = "3.4.0.20260901"
+version = "3.4.0.20261216"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "types-croniter" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/e9/cdbc1d97207921da0f8d997157a76abdb637e8f03c9c0ef38703fbd9bc8c/types_python_crontab-3.4.0.20260901.tar.gz", hash = "sha256:f9faa406964b742145002133ac43bdcd7ae00037b27c7d9b7d3bbed6f936720a", size = 12510, upload-time = "2026-09-01T06:54:55.796Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/95/7f/24b27a1e479e2f9e78618a952c1652ad3032900458f78241dd182578e69f/types_python_crontab-3.4.0.20261216.tar.gz", hash = "sha256:c79cdc8fc37215ae5194b524047bdc072acdb8e85ca02c2bfa4807842c934462", size = 12584, upload-time = "2026-12-16T12:58:16.969Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/f1/1f7bba20f88e9a02c271a4dabbe9a5db482bffe2ca71aa46c651fb2955f8/types_python_crontab-3.4.0.20260901-py3-none-any.whl", hash = "sha256:d502a63cf0f10e40a56da815ee672e06d55d63f0dd93fdcc1d188eeb692fc7f9", size = 12087, upload-time = "2026-09-01T06:54:54.864Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/d8/2a15a29325db153c2cb818bd431db83825070bfe29e47601caf1452a708b/types_python_crontab-3.4.0.20261216-py3-none-any.whl", hash = "sha256:241ace1bcdce2cb5d30bbf345a4652b75061251ee6cdc0a9cd2abf4fa0dae11a", size = 12084, upload-time = "2026-12-16T12:58:16.142Z" },
 ]
 
 [[package]]
